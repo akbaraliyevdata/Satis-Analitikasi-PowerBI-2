@@ -1,4 +1,5 @@
-# Satis-Analitikasi-PowerBI-2
+# Satis-Analitikasi-PowerBI
+
 Power BI ilə satış, plan və müqayisə analitikası. Üç səhifəli interaktiv hesabat
 # Satış Analitikası — Power BI
 
